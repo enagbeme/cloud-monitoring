@@ -1,0 +1,16 @@
+# Terraform state files (contain sensitive info — never commit)
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Crash logs
+crash.log
+
+# Variable overrides with secrets
+*.tfvars
+!example.tfvars
+
+# IDE
+.vscode/
+.idea/
